@@ -4,7 +4,7 @@
 
 [Illustrated user’s guide](manual/README.md) · [GitHub Releases](https://github.com/cyberdeliaAI/tabfive-releases/releases)
 
-**Private preparation.** No installer has been published. The screenshots illustrate a development version. GitHub’s automatically generated source archives of this repository contain documentation, not the application.
+**Private beta for Apple silicon.** Find the signed disk image and its SHA-256 checksum under [TabFive 1.0.1 Beta 1](https://github.com/cyberdeliaAI/tabfive-releases/releases/tag/v1.0.1-beta.1). Use a separate test account and disposable files. Please keep this build private.
 
 ![TabFive with independent panels and tabs in light mode](images/light.webp)
 
@@ -19,8 +19,8 @@
 
 ## Downloads and updates
 
-This repository is the designated home of future TabFive releases. Approved installers will be attached to a versioned **GitHub Release**. There is no package on the default branch.
+Download the attached `TabFive-1.0.1-beta.1.dmg` while signed in to GitHub with access to this repository. GitHub’s automatic source archives contain the illustrated guide and other documentation. Only the disk image contains the app.
 
-The app’s update checker uses public GitHub release metadata. Private preparation builds can show local update information without contacting GitHub. Once a build has a public release source, a manual check is separate from the optional automatic check. Automatic checks are off by default. TabFive can open a newer release page at your request. It does not silently download or install an update.
+This beta has no configured update source. It makes no requests to GitHub to check for updates. Future builds with an approved public source will offer manual checks and optional automatic checks, off by default. TabFive opens a newer stable release page only on request.
 
 See [release conventions](RELEASES.md) for the version and asset naming rules.

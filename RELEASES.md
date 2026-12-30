@@ -2,6 +2,12 @@
 
 Cyberdelia reserves `cyberdeliaAI/tabfive-releases` for approved TabFive distribution assets, release notes and documentation. No workflow in this repository creates releases or publishes builds. Keep it private during preparation.
 
+## Private beta channel
+
+Use a separate tag for each test build, starting with `v1.0.1-beta.1`. Mark the GitHub release as a **pre-release** and keep the repository private. Reserve `v1.0.1` for a stable release. The app’s version fields remain `1.0.1` for this first beta. Identify the exact build by its release tag and checksum.
+
+Attach the signed, notarized and stapled `TabFive-1.0.1-beta.1.dmg` and the SHA-256 file computed after stapling. Include the app source revision in the notes. The tag belongs to this documentation repository. Keep the public website free of beta download links.
+
 ## Stable channel
 
 | Item | Convention |
