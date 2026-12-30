@@ -1,0 +1,55 @@
+TABFIVE FREEWARE LICENSE
+
+Version 1
+Copyright (c) 2026 Cyberdelia. All rights reserved.
+
+1. Using TabFive
+
+Cyberdelia grants you permission to install and use this version of
+TabFive free of charge for personal and business use on any number of
+Macs. You may make backups and share complete, unmodified copies within
+your household or organization. Include this license and the third-party
+notices with each copy. Cyberdelia retains its rights in the application.
+TabFive is closed source.
+
+2. Distribution and changes
+
+Please direct others to https://tabfive.app/ for official downloads.
+Package managers may link to official downloads. Without permission from
+Cyberdelia you may not sell, rent, charge for, publicly redistribute or
+bundle TabFive with another product. You may not modify, distribute
+modified copies of, or reverse engineer the application except where
+applicable law permits it. Do not use the TabFive name or artwork to
+suggest that Cyberdelia produced or endorsed another product.
+
+3. Your files and backups
+
+Using TabFive gives Cyberdelia no rights to the files, folders, archives
+or other data you manage with it, whether stored locally or remotely.
+The rights of their respective owners remain unchanged.
+
+Keep independent, tested backups of important data. Check the source,
+destination and selection before replacing, synchronizing or deleting
+files. After an interruption, verify the contents of your copies before
+removing any original or temporary files.
+
+4. Third-party software
+
+Third-party components retain their own licenses. The accompanying
+third-party notices describe those terms. Nothing here restricts rights
+granted by those licenses.
+
+5. Warranty and liability
+
+To the extent permitted by applicable law, Cyberdelia provides TabFive
+as is, without warranties, and excludes liability for damage arising
+from use of the app or inability to use it, including loss of data.
+Nothing in this license limits rights or remedies that applicable law
+does not allow you to waive.
+
+6. Versions and termination
+
+This license applies to the version supplied with it. Changes to the
+terms for later versions do not change your rights under this license.
+If you breach these terms, permission to use TabFive ends and you must
+remove your copies of the app. Your rights in your data are unaffected.

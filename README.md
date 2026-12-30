@@ -6,7 +6,7 @@
 
 ## Private release
 
-**[TabFive 1.0.1 for macOS →](https://github.com/cyberdeliaAI/tabfive-releases/releases/tag/v1.0.1)**<br>Apple silicon · macOS 12 or later · First launch on macOS 12 still needs testing.
+**[TabFive 1.0.2 for macOS →](https://github.com/cyberdeliaAI/tabfive-releases/releases/tag/v1.0.2)**<br>Apple silicon · macOS 12 or later · First launch on macOS 12 still needs testing.
 
 Sign in with your invited GitHub account to get the signed disk image, checksum and installation steps. Choose the `.dmg` for the app. The source archives contain documentation.
 
@@ -44,6 +44,12 @@ The [illustrated guide](manual/README.md) covers all 14 tasks, including [openin
 
 ## Updates
 
-TabFive 1.0.1 does not contact GitHub to check for updates. Check [Releases](https://github.com/cyberdeliaAI/tabfive-releases/releases) for test builds you can access.
+TabFive 1.0.2 adds **TabFive → Check for Updates…** for a one-time check. Automatic checks are off by default. You can enable a check at launch under **Settings → Updates**, at most once every 24 hours.
+
+The app only sees public releases. While this repository remains private, use [Releases](https://github.com/cyberdeliaAI/tabfive-releases/releases) with your invited account. If you have 1.0.1, download 1.0.2 manually. TabFive never downloads or installs a new version on its own.
+
+## License
+
+TabFive 1.0.2 is [freeware for personal and business use](License.txt). Open **TabFive → Licenses** for the full terms and third-party notices. Keep independent backups of important files.
 
 [Release conventions](RELEASES.md) · [tabfive.app](https://tabfive.app/)
