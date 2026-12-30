@@ -4,14 +4,16 @@
 
 [Tour](https://tabfive.app/#screenshots) · [Guide](manual/README.md) · [Shortcuts](https://tabfive.app/#shortcuts) · [All releases](https://github.com/cyberdeliaAI/tabfive-releases/releases)
 
-## Private release
+## Download for macOS
 
 **[TabFive 1.0.2 for macOS →](https://github.com/cyberdeliaAI/tabfive-releases/releases/tag/v1.0.2)**<br>Apple silicon · macOS 12 or later · First launch on macOS 12 still needs testing.
 
-Sign in with your invited GitHub account to get the signed disk image, checksum and installation steps. Choose the `.dmg` for the app. The source archives contain documentation.
+**[Download TabFive 1.0.2 (5.7 MB)](https://github.com/cyberdeliaAI/tabfive-releases/releases/download/v1.0.2/TabFive-1.0.2.dmg)** · [SHA-256 file](https://github.com/cyberdeliaAI/tabfive-releases/releases/download/v1.0.2/TabFive-1.0.2.dmg.sha256)
+
+The app is signed with Developer ID and the disk image is notarized by Apple. The source archives contain this documentation repository.
 
 > [!IMPORTANT]
-> Keep this build private. Use a separate macOS test account and disposable files.
+> Keep independent backups and try new workflows with disposable files first. See the [release notes](https://github.com/cyberdeliaAI/tabfive-releases/releases/tag/v1.0.2) for installation steps and known limitations.
 
 ## From one folder to another
 
@@ -46,7 +48,7 @@ The [illustrated guide](manual/README.md) covers all 14 tasks, including [openin
 
 TabFive 1.0.2 adds **TabFive → Check for Updates…** for a one-time check. Automatic checks are off by default. You can enable a check at launch under **Settings → Updates**, at most once every 24 hours.
 
-The app only sees public releases. While this repository remains private, use [Releases](https://github.com/cyberdeliaAI/tabfive-releases/releases) with your invited account. If you have 1.0.1, download 1.0.2 manually. TabFive never downloads or installs a new version on its own.
+No GitHub account is required. The app checks public release information anonymously. If you have 1.0.1, download 1.0.2 manually. TabFive never downloads or installs a new version on its own.
 
 ## License
 
