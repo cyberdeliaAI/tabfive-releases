@@ -1,26 +1,49 @@
-# TabFive for macOS
+[![TabFive by Cyberdelia. Two panes. One keyboard.](images/tabfive.png)](https://tabfive.app/)
 
-**Two panes. One keyboard.** A compact file manager for macOS by Cyberdelia.
+**TabFive for macOS** keeps two folders side by side. Pick files on the left, check their destination on the right, and press <kbd>F5</kbd> to review the copy.
 
-[Illustrated user’s guide](manual/README.md) · [GitHub Releases](https://github.com/cyberdeliaAI/tabfive-releases/releases)
+[Tour](https://tabfive.app/#screenshots) · [Guide](manual/README.md) · [Shortcuts](https://tabfive.app/#shortcuts) · [All releases](https://github.com/cyberdeliaAI/tabfive-releases/releases)
 
-**Private beta for Apple silicon.** Find the signed disk image and its SHA-256 checksum under [TabFive 1.0.1 Beta 1](https://github.com/cyberdeliaAI/tabfive-releases/releases/tag/v1.0.1-beta.1). Use a separate test account and disposable files. Please keep this build private.
+## Try the private beta
 
-![TabFive with independent panels and tabs in light mode](images/light.webp)
+**[TabFive 1.0.1 Beta 1 for macOS →](https://github.com/cyberdeliaAI/tabfive-releases/releases/tag/v1.0.1-beta.1)**<br>Apple silicon · macOS 12 or later · First launch on macOS 12 still needs testing.
 
-## Working with files
+Sign in with your invited GitHub account to get the signed disk image, checksum and installation steps. Choose the `.dmg` for the app. The source archives contain documentation.
 
-- Keep the source and destination visible. Switch sides with Tab and mark files with Space.
-- Review a copy with F5. Check proposed names before renaming a batch with Control-M.
-- Read local text with F3, compare two versions with Shift-F3 and review synchronization directions with Control-Shift-S.
-- Browse ZIP archives in a panel. Organize saved SFTP, FTPS and FTP profiles with Control-F.
+> [!IMPORTANT]
+> Keep this build private. Use a separate macOS test account and disposable files.
 
-![Side-by-side comparison of two text files](images/compare.webp)
+## From one folder to another
 
-## Downloads and updates
+Open a folder of sample photos in one panel and an empty folder in the other. The blue path bar shows which panel is active. Each side remembers its own tabs, cursor and sort order.
 
-Download the attached `TabFive-1.0.1-beta.1.dmg` while signed in to GitHub with access to this repository. GitHub’s automatic source archives contain the illustrated guide and other documentation. Only the disk image contains the app.
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/dark.webp">
+  <img src="images/light.webp" alt="TabFive with Atlas open on the left and Delivery on the right. The blue bar marks the active folder.">
+</picture>
+</p>
 
-This beta has no configured update source. It makes no requests to GitHub to check for updates. Future builds with an approved public source will offer manual checks and optional automatic checks, off by default. TabFive opens a newer stable release page only on request.
+| Key | Try it |
+| --- | --- |
+| <kbd>Tab</kbd> | Switch between [the two panels](manual/README.md#two-independent-panels). |
+| <kbd>Space</kbd> | [Mark a photo](manual/README.md#mark-several-files). Press again to clear the mark. |
+| <kbd>F3</kbd> | [Read a text file](manual/README.md#read-a-text-file) without leaving the folder. |
+| <kbd>F5</kbd> | [Review the destination](manual/README.md#copy-to-the-other-panel). Press <kbd>Esc</kbd> to cancel. |
 
-See [release conventions](RELEASES.md) for the version and asset naming rules.
+On some Mac keyboards, hold <kbd>Fn</kbd> with a function key.
+
+## Before you change a file
+
+| [Compare two drafts](manual/README.md#compare-two-files) | [Rename a batch](manual/README.md#rename-a-batch) |
+| --- | --- |
+| [![Two versions of Field notes.txt with differences highlighted](images/compare.webp)](images/compare.webp) | [![Camera filenames alongside the proposed Atlas filenames](images/rename.webp)](images/rename.webp) |
+| Mark two files. Press <kbd>Shift</kbd> + <kbd>F3</kbd> and use <kbd>Enter</kbd> to jump to the next difference. | Mark a set of photos. Press <kbd>Control</kbd> + <kbd>M</kbd> to check each new name before applying it. |
+
+The [illustrated guide](manual/README.md) covers all 14 tasks, including [opening ZIP files](manual/README.md#browse-a-zip-archive), [reviewing a sync plan](manual/README.md#synchronize-folders) and [organizing connections](manual/README.md#organize-connections).
+
+## Updates
+
+This beta does not contact GitHub to check for updates. Check [Releases](https://github.com/cyberdeliaAI/tabfive-releases/releases) for test builds you can access.
+
+[Release conventions](RELEASES.md) · [tabfive.app](https://tabfive.app/)
