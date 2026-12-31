@@ -1,4 +1,6 @@
-[![TabFive by Cyberdelia. Two panes. One keyboard.](images/tabfive.png)](https://tabfive.app/)
+<a href="https://tabfive.app/"><img src="images/tabfive-box.png" alt="TabFive in an imagined 1990s software box with a floppy disk and user’s guide" align="right" width="46%"></a>
+
+# TabFive
 
 **TabFive for macOS** keeps two folders side by side. Pick files on the left, check their destination on the right, and press <kbd>F5</kbd> to review the copy.
 
