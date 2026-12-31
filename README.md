@@ -6,14 +6,20 @@
 
 ## Download for macOS
 
-**[TabFive 1.0.2 for macOS →](https://github.com/cyberdeliaAI/tabfive-releases/releases/tag/v1.0.2)**<br>Apple silicon · macOS 12 or later · First launch on macOS 12 still needs testing.
+**[TabFive 1.0.3 for macOS →](https://github.com/cyberdeliaAI/tabfive-releases/releases/tag/v1.0.3)**<br>Apple silicon · macOS 12 or later · First launch on macOS 12 still needs testing.
 
-**[Download TabFive 1.0.2 (5.7 MB)](https://github.com/cyberdeliaAI/tabfive-releases/releases/download/v1.0.2/TabFive-1.0.2.dmg)** · [SHA-256 file](https://github.com/cyberdeliaAI/tabfive-releases/releases/download/v1.0.2/TabFive-1.0.2.dmg.sha256)
+**[Download TabFive 1.0.3 (5.7 MB)](https://github.com/cyberdeliaAI/tabfive-releases/releases/download/v1.0.3/TabFive-1.0.3.dmg)** · [SHA-256 file](https://github.com/cyberdeliaAI/tabfive-releases/releases/download/v1.0.3/TabFive-1.0.3.dmg.sha256)
 
 The app is signed with Developer ID and the disk image is notarized by Apple. The source archives contain this documentation repository.
 
 > [!IMPORTANT]
-> Keep independent backups and try new workflows with disposable files first. See the [release notes](https://github.com/cyberdeliaAI/tabfive-releases/releases/tag/v1.0.2) for installation steps and known limitations.
+> Keep independent backups and try new workflows with disposable files first. See the [release notes](https://github.com/cyberdeliaAI/tabfive-releases/releases/tag/v1.0.3) for installation steps and known limitations.
+
+## New in 1.0.3
+
+- Press **Command-1** or **Command-2** and choose **Network** to find nearby SMB servers. Save a share when you connect or from **Control-F**.
+- Turn on **Verify copies on local and mounted volumes** in the F5 dialog to compare file contents before replacing the destination.
+- Choose where to pack and extract archives, show sizes in binary units or open folders by hovering while dragging.
 
 ## From one folder to another
 
@@ -46,12 +52,12 @@ The [illustrated guide](manual/README.md) covers all 14 tasks, including [openin
 
 ## Updates
 
-TabFive 1.0.2 adds **TabFive → Check for Updates…** for a one-time check. Automatic checks are off by default. You can enable a check at launch under **Settings → Updates**, at most once every 24 hours.
+In TabFive 1.0.2 or later, use **TabFive → Check for Updates…** for a one-time check. Automatic checks are off by default. You can enable a check at launch under **Settings → Updates**, at most once every 24 hours.
 
-No GitHub account is required. The app checks public release information anonymously. If you have 1.0.1, download 1.0.2 manually. TabFive never downloads or installs a new version on its own.
+No GitHub account is required. The app checks public release information anonymously. If you have 1.0.1, download 1.0.3 manually. TabFive never downloads or installs a new version on its own.
 
 ## License
 
-TabFive 1.0.2 is [freeware for personal and business use](License.txt). Open **TabFive → Licenses** for the full terms and third-party notices. Keep independent backups of important files.
+TabFive 1.0.3 is [freeware for personal and business use](License.txt). Open **TabFive → Licenses** for the full terms and third-party notices. Keep independent backups of important files.
 
 [Release conventions](RELEASES.md) · [tabfive.app](https://tabfive.app/)

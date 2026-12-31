@@ -6,12 +6,13 @@ Cyberdelia reserves `cyberdeliaAI/tabfive-releases` for approved TabFive distrib
 
 | Version | App revision | Signed and notarized disk image | Update checks |
 | --- | --- | --- | --- |
+| [1.0.3](https://github.com/cyberdeliaAI/tabfive-releases/releases/tag/v1.0.3) | `b633257adcc3f39168d46e33b4325f7e637a87fb` | `TabFive-1.0.3.dmg` | Optional, automatic checks off by default |
 | [1.0.2](https://github.com/cyberdeliaAI/tabfive-releases/releases/tag/v1.0.2) | `818494b78f3e98a10e4f7cfe65472437394377b9` | `TabFive-1.0.2.dmg` | Optional, automatic checks off by default |
 | [1.0.1](https://github.com/cyberdeliaAI/tabfive-releases/releases/tag/v1.0.1) | `f194b066ebf90c9883d7cdbf0e475098bdfd7740` | `TabFive-1.0.1.dmg` | Disabled |
 
-Record the app revision in the release notes and calculate SHA-256 after stapling. Each tag belongs to this documentation repository. The [freeware terms](License.txt) accompany version 1.0.2.
+Record the app revision in the release notes and calculate SHA-256 after stapling. Each tag belongs to this documentation repository. The [freeware terms](License.txt) accompany versions 1.0.2 and 1.0.3.
 
-Version 1.0.1 has no update source. In version 1.0.2, a manual or optional automatic check reads public release information without using a GitHub account.
+Version 1.0.1 has no update source. From version 1.0.2 onward, a manual or optional automatic check reads public release information without using a GitHub account.
 
 ## Stable channel
 

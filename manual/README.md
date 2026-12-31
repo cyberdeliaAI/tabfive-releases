@@ -49,6 +49,10 @@ Press Shift-Space to mark a file and step down. Space toggles a mark without mov
 
 Press F5 to review the marked files and destination. The other panel supplies the destination folder. Check the path before choosing Copy, or press Escape to cancel.
 
+In 1.0.3, select **Verify copies on local and mounted volumes** in the F5 dialog to check the contents of each file before putting it in place. Press **Command-period** during the check to cancel. Files that have already finished stay in place. Set the default in **Settings → Operation**. Verification takes extra time, especially over a network.
+
+When you type an upload address or a destination inside a ZIP, the saved preference leaves that operation on its own checks. If you explicitly enabled verification for this copy, clear it to upload or confirm the switch to ZIP checks. For one file, use `photos.zip/` to add it to an existing ZIP and `photos.zip` to copy under that name.
+
 ![Copy dialog listing three photos and the target folder on Vault.](../images/copy.webp)
 
 ## Filter a folder
@@ -97,6 +101,8 @@ Press Enter on a ZIP to browse its contents in the current panel. Mark entries a
 
 Mark the files and press Option-F5. Select a format, check the destination and choose whether to leave out macOS metadata. Choose Pack to start.
 
+In 1.0.3, **Settings → Archives** lets you choose the source folder or the opposite panel as the suggested destination for packing and extraction separately. Check the proposed path before confirming.
+
 ![The Pack dialog for three files with ZIP selected.](../images/pack.webp)
 
 ## Synchronize folders
@@ -113,6 +119,10 @@ Open both folders and compare them. Check the direction, comparison method and a
 
 Press Control-F to see saved connections. Use F7 to make a folder and F6 to move a profile. Type to filter the list. Choose Connect only when ready.
 
+In 1.0.3, press **Command-1** for the left panel or **Command-2** for the right and choose **Network**. TabFive searches once for nearby SMB servers. Select a server and press Enter to choose a share through macOS. If the server is absent, use **Command-K** to enter its address.
+
+Select **Save in Connections after connecting** to review and save a share. For a share already opened through TabFive, use **Control-F → Save current SMB location…** to include the subfolder you are viewing.
+
 ![Fictional SFTP and FTPS profiles arranged in Publishing, Storage and Studio folders.](../images/connections.webp)
 
 ## Adjust the display
@@ -120,6 +130,8 @@ Press Control-F to see saved connections. Use F7 to make a folder and F6 to move
 **Command + ,**
 
 Open Settings, choose Display and press Tab to reach its options. Adjust text size, row height or the buttons between panels. Changes take effect immediately.
+
+In 1.0.3, choose binary units under **Display** to see sizes such as KiB, MiB and GiB. Under **Mouse**, enable **Open folders while dragging over them** for a temporary folder preview. Review the destination after dropping the files.
 
 ![Display settings with the category list on the left and file panel options on the right.](../images/settings.webp)
 
