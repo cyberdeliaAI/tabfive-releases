@@ -12,9 +12,6 @@
 
 The app is signed with Developer ID and the disk image is notarized by Apple. The source archives contain this documentation repository.
 
-> [!IMPORTANT]
-> Keep independent backups and try new workflows with disposable files first. See the [release notes](https://github.com/cyberdeliaAI/tabfive-releases/releases/tag/v1.0.3) for installation steps and known limitations.
-
 ## New in 1.0.3
 
 - Press **Command-1** or **Command-2** and choose **Network** to find nearby SMB servers. Save a share when you connect or from **Control-F**.
