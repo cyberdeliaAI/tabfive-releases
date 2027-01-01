@@ -6,17 +6,18 @@
 
 ## Download for macOS
 
-**[TabFive 1.0.3 for macOS →](https://github.com/cyberdeliaAI/tabfive-releases/releases/tag/v1.0.3)**<br>Apple silicon · macOS 12 or later · First launch on macOS 12 still needs testing.
+**[TabFive 1.0.4 for macOS →](https://github.com/cyberdeliaAI/tabfive-releases/releases/tag/v1.0.4)**<br>Apple silicon · macOS 12 or later · First launch on macOS 12 still needs testing.
 
-**[Download TabFive 1.0.3 (5.7 MB)](https://github.com/cyberdeliaAI/tabfive-releases/releases/download/v1.0.3/TabFive-1.0.3.dmg)** · [SHA-256 file](https://github.com/cyberdeliaAI/tabfive-releases/releases/download/v1.0.3/TabFive-1.0.3.dmg.sha256)
+**[Download TabFive 1.0.4 (6.5 MB)](https://github.com/cyberdeliaAI/tabfive-releases/releases/download/v1.0.4/TabFive-1.0.4.dmg)** · [SHA-256 file](https://github.com/cyberdeliaAI/tabfive-releases/releases/download/v1.0.4/TabFive-1.0.4.dmg.sha256)
 
 The app is signed with Developer ID and the disk image is notarized by Apple. The source archives contain this documentation repository.
 
-## New in 1.0.3
+## New in 1.0.4
 
-- Press **Command-1** or **Command-2** and choose **Network** to find nearby SMB servers. Save a share when you connect or from **Control-F**.
-- Turn on **Verify copies on local and mounted volumes** in the F5 dialog to compare file contents before replacing the destination.
-- Choose where to pack and extract archives, show sizes in binary units or open folders by hovering while dragging.
+- Right-click the new **T5** icon in the Dock while TabFive is running to open a tab, jump to a folder, manage connections, check Activity or open Settings.
+- Choose **Classic** under **Settings → Display → Panel style**. Press **Shift-Command-J** for Quick Places and type to search.
+- [Save synchronization profiles](manual/README.md#synchronize-folders) and exclude names such as `*.tmp;node_modules`. Opening a profile only compares the two folders.
+- See [copy and move estimates](manual/README.md#copy-to-the-other-panel) and cancel the final move check with **Command-period**.
 
 ## From one folder to another
 
@@ -51,7 +52,7 @@ The [illustrated guide](manual/README.md) covers all 14 tasks, including [openin
 
 In TabFive 1.0.2 or later, use **TabFive → Check for Updates…** for a one-time check. Automatic checks are off by default. You can enable a check at launch under **Settings → Updates**, at most once every 24 hours.
 
-No GitHub account is required. The app checks public release information anonymously. If you have 1.0.1, download 1.0.3 manually. TabFive never downloads or installs a new version on its own.
+No GitHub account is required. The app checks public release information anonymously. If you have 1.0.1, download the current DMG manually. TabFive never downloads or installs a new version on its own.
 
 ## Community
 
@@ -63,6 +64,6 @@ For bug reports, include your app version, operating system and steps to reprodu
 
 ## License
 
-TabFive 1.0.3 is [freeware for personal and business use](License.txt). Open **TabFive → Licenses** for the full terms and third-party notices. Keep independent backups of important files.
+TabFive 1.0.4 is [freeware for personal and business use](License.txt). Open **TabFive → Licenses** for the full terms and third-party notices. Keep independent backups of important files.
 
 [Release conventions](RELEASES.md) · [tabfive.app](https://tabfive.app/)

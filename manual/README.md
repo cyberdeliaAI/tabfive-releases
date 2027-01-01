@@ -25,6 +25,10 @@ The screenshots show fictional files and connections in TabFive 1.0.1 for macOS.
 
 Switch between panels with Tab. Each side keeps its own tabs, cursor and sort order. Here, Atlas is open on the left and Delivery on the right.
 
+Press **Shift-Command-J** in either panel to open Quick Places. Type to filter favourites and volumes and search recent folders and saved connections. Press **Option-1** through **Option-9** to choose a visible numbered destination.
+
+Right-click the **T5** icon in the Dock while TabFive is running. Choose **New Tab**, **Quick Places…**, **Servers**, **Connect to Server…**, **Activity** or **Settings…**. Finish an open dialog, rename or preview first.
+
 ![TabFive in light mode with Atlas and Delivery open on separate volumes.](../images/light.webp)
 
 ## Dark appearance
@@ -49,9 +53,13 @@ Press Shift-Space to mark a file and step down. Space toggles a mark without mov
 
 Press F5 to review the marked files and destination. The other panel supplies the destination folder. Check the path before choosing Copy, or press Escape to cancel.
 
-In 1.0.3, select **Verify copies on local and mounted volumes** in the F5 dialog to check the contents of each file before putting it in place. Press **Command-period** during the check to cancel. Files that have already finished stay in place. Set the default in **Settings → Operation**. Verification takes extra time, especially over a network.
+From 1.0.3 onward, select **Verify copies on local and mounted volumes** in the F5 dialog to check the contents of each file before putting it in place. Press **Command-period** during the check to cancel. Files that have already finished stay in place. Set the default in **Settings → Operation**. Verification takes extra time, especially over a network.
 
 When you type an upload address or a destination inside a ZIP, the saved preference leaves that operation on its own checks. If you explicitly enabled verification for this copy, clear it to upload or confirm the switch to ZIP checks. For one file, use `photos.zip/` to add it to an existing ZIP and `photos.zip` to copy under that name.
+
+For local and mounted folders, **F5** and **F6** estimate the size, free space and existing names. You can start immediately. Editing the destination hides the estimates for the old location. Volumes mounted inside a folder are skipped and reported. Select such a volume directly to copy it.
+
+During **Checking move**, press **Command-period** to stop the comparison. Completed copies stay in place. The file being checked and any originals still awaiting removal stay at the source. Check both locations before retrying.
 
 ![Copy dialog listing three photos and the target folder on Vault.](../images/copy.webp)
 
@@ -101,7 +109,7 @@ Press Enter on a ZIP to browse its contents in the current panel. Mark entries a
 
 Mark the files and press Option-F5. Select a format, check the destination and choose whether to leave out macOS metadata. Choose Pack to start.
 
-In 1.0.3, **Settings → Archives** lets you choose the source folder or the opposite panel as the suggested destination for packing and extraction separately. Check the proposed path before confirming.
+From 1.0.3 onward, **Settings → Archives** lets you choose the source folder or the opposite panel as the suggested destination for packing and extraction separately. Check the proposed path before confirming.
 
 ![The Pack dialog for three files with ZIP selected.](../images/pack.webp)
 
@@ -111,6 +119,12 @@ In 1.0.3, **Settings → Archives** lets you choose the source folder or the opp
 
 Open both folders and compare them. Check the direction, comparison method and arrows on each row. An arrow toward an existing file means replacement. Review all changes before choosing Synchronize.
 
+For local or mounted folders, press **Command-S** to save both paths and their comparison options. **Command-O** opens Profiles. Opening a profile compares the folders without starting any file operations. Mount any missing volume first.
+
+Use **Exclude…** (**Command-E**) to leave names out of the plan. For example, enter `*.tmp;node_modules` and compare again. A new comparison clears manual row choices. Select the excluded count to inspect skipped paths. In a partial folder, excluded items and their enclosing folders stay in place.
+
+**View** filters only the preview. Choose **All** to review the full plan. **Synchronize** includes hidden actions and asks for confirmation when any are hidden.
+
 ![A two-way synchronization preview between two Atlas folders with copy directions.](../images/sync.webp)
 
 ## Organize connections
@@ -119,7 +133,7 @@ Open both folders and compare them. Check the direction, comparison method and a
 
 Press Control-F to see saved connections. Use F7 to make a folder and F6 to move a profile. Type to filter the list. Choose Connect only when ready.
 
-In 1.0.3, press **Command-1** for the left panel or **Command-2** for the right and choose **Network**. TabFive searches once for nearby SMB servers. Select a server and press Enter to choose a share through macOS. If the server is absent, use **Command-K** to enter its address.
+From 1.0.3 onward, press **Command-1** for the left panel or **Command-2** for the right and choose **Network**. TabFive searches once for nearby SMB servers. Select a server and press Enter to choose a share through macOS. If the server is absent, use **Command-K** to enter its address.
 
 Select **Save in Connections after connecting** to review and save a share. For a share already opened through TabFive, use **Control-F → Save current SMB location…** to include the subfolder you are viewing.
 
@@ -131,7 +145,13 @@ Select **Save in Connections after connecting** to review and save a share. For 
 
 Open Settings, choose Display and press Tab to reach its options. Adjust text size, row height or the buttons between panels. Changes take effect immediately.
 
-In 1.0.3, choose binary units under **Display** to see sizes such as KiB, MiB and GiB. Under **Mouse**, enable **Open folders while dragging over them** for a temporary folder preview. Review the destination after dropping the files.
+From 1.0.3 onward, choose binary units under **Display** to see sizes such as KiB, MiB and GiB. Under **Mouse**, enable **Open folders while dragging over them** for a temporary folder preview. Review the destination after dropping the files.
+
+Choose **Display → Panel style → Classic** for blue panels, white folders, cyan files and yellow marks. Choose **Standard** to switch back. The macOS appearance setting is independent.
+
+Under **Privacy & Access**, review folder, disk and local network permissions. Full Disk Access is optional. If macOS offers **Choose Folders**, you can limit access to the folders you need.
+
+After installing TabFive in Applications, use **Operation → Default file browser…** for compatible *Reveal in Finder* commands or **Default app for folders…** to open folders. Reopen other apps after changing these settings. Some apps always use Finder. Choose **Restore Finder** for each role you changed before removing TabFive.
 
 ![Display settings with the category list on the left and file panel options on the right.](../images/settings.webp)
 
