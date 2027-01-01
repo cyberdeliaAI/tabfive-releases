@@ -2,22 +2,23 @@
 
 [Back to TabFive](../README.md)
 
-The screenshots show fictional files and connections in TabFive 1.0.1 for macOS. These examples use default shortcuts. On some keyboards, hold Fn with a function key.
+The screenshots show fictional files and connections in TabFive 1.0.4 for macOS. These examples use default shortcuts. On some keyboards, hold Fn with a function key.
 
 1. [Two independent panels](#two-independent-panels)
 2. [Dark appearance](#dark-appearance)
-3. [Mark several files](#mark-several-files)
-4. [Copy to the other panel](#copy-to-the-other-panel)
-5. [Filter a folder](#filter-a-folder)
-6. [Read a text file](#read-a-text-file)
-7. [Compare two files](#compare-two-files)
-8. [Rename a batch](#rename-a-batch)
-9. [Browse a ZIP archive](#browse-a-zip-archive)
-10. [Create an archive](#create-an-archive)
-11. [Synchronize folders](#synchronize-folders)
-12. [Organize connections](#organize-connections)
-13. [Adjust the display](#adjust-the-display)
-14. [Customize shortcuts](#customize-shortcuts)
+3. [Classic panels](#classic-panels)
+4. [Mark several files](#mark-several-files)
+5. [Copy to the other panel](#copy-to-the-other-panel)
+6. [Filter a folder](#filter-a-folder)
+7. [Read a text file](#read-a-text-file)
+8. [Compare two files](#compare-two-files)
+9. [Rename a batch](#rename-a-batch)
+10. [Browse a ZIP archive](#browse-a-zip-archive)
+11. [Create an archive](#create-an-archive)
+12. [Synchronize folders](#synchronize-folders)
+13. [Organize connections](#organize-connections)
+14. [Adjust the display](#adjust-the-display)
+15. [Customize shortcuts](#customize-shortcuts)
 
 ## Two independent panels
 
@@ -39,11 +40,19 @@ Choose Dark from the Appearance menu, or choose System to follow macOS. The blue
 
 ![The same folders in dark mode, with the Atlas guide selected on the left.](../images/dark.webp)
 
+## Classic panels
+
+**Settings → Display → Panel style → Classic**
+
+The blue panels use white for folders, cyan for files and yellow for marks. Three photos are marked below. The turquoise cursor rests on a different file. Choose **Standard** to switch back. The panel style applies to both sides independently of the macOS appearance.
+
+![Classic blue panels with three JPEGs marked in yellow and the cursor on Ferry schedule.pdf.](../images/classic.webp)
+
 ## Mark several files
 
 **Shift + Space**
 
-Press Shift-Space to mark a file and step down. Space toggles a mark without moving. The three marked photos stay red when the blue cursor moves to the PDF.
+Press Shift-Space to mark a file and step down. Space toggles a mark without moving. In Standard, the three marked photos stay red when the cursor moves to the PDF.
 
 ![Three marked JPEGs and a separate cursor on Ferry schedule.pdf.](../images/marks.webp)
 
@@ -61,15 +70,15 @@ For local and mounted folders, **F5** and **F6** estimate the size, free space a
 
 During **Checking move**, press **Command-period** to stop the comparison. Completed copies stay in place. The file being checked and any originals still awaiting removal stay at the source. Check both locations before retrying.
 
-![Copy dialog listing three photos and the target folder on Vault.](../images/copy.webp)
+![Copy dialog for three photos with 14.4 MB selected and 12.6 GB free on Vault.](../images/copy.webp)
 
 ## Filter a folder
 
 **Control + S**
 
-Type *.jpg;*.pdf to show JPEG and PDF files side by side in the same list. Enter keeps the filter. Escape clears it. Hidden marks do not count while filtered out.
+Type `*.jpg;*.pdf` to show JPEG and PDF files side by side in the same list. Enter keeps the filter. Escape clears it. Hidden marks do not count while filtered out.
 
-![The quick filter shows 12 matches for two filename patterns.](../images/filter.webp)
+![The quick filter shows 14 matches for the JPEG and PDF patterns.](../images/filter.webp)
 
 ## Read a text file
 
@@ -85,7 +94,7 @@ Press F3 on a local text file. Use 1 for text, 2 for binary, 3 for hex or 4 for 
 
 Mark two files and press Shift-F3. The two versions appear side by side. Press Enter to jump to the next difference, or Backspace for the previous one.
 
-![Two versions of Field notes.txt with the changed words and lines highlighted.](../images/compare.webp)
+![Guide draft.txt and Guide final.txt with five groups of differences highlighted.](../images/compare.webp)
 
 ## Rename a batch
 
@@ -125,7 +134,7 @@ Use **Exclude…** (**Command-E**) to leave names out of the plan. For example, 
 
 **View** filters only the preview. Choose **All** to review the full plan. **Synchronize** includes hidden actions and asks for confirmation when any are hidden.
 
-![A two-way synchronization preview between two Atlas folders with copy directions.](../images/sync.webp)
+![Two-way synchronization preview with 22 items to copy right and six to copy left.](../images/sync.webp)
 
 ## Organize connections
 
@@ -153,7 +162,7 @@ Under **Privacy & Access**, review folder, disk and local network permissions. F
 
 After installing TabFive in Applications, use **Operation → Default file browser…** for compatible *Reveal in Finder* commands or **Default app for folders…** to open folders. Reopen other apps after changing these settings. Some apps always use Finder. Choose **Restore Finder** for each role you changed before removing TabFive.
 
-![Display settings with the category list on the left and file panel options on the right.](../images/settings.webp)
+![Display settings with the Panel style control set to Standard.](../images/settings.webp)
 
 ## Customize shortcuts
 
@@ -161,4 +170,4 @@ After installing TabFive in Applications, use **Operation → Default file brows
 
 Review Commander alternatives or switch to All commands to edit a binding. Check the Changes tab before choosing Apply. Cancel leaves the draft unapplied.
 
-![The Keyboard shortcuts window showing optional Commander bindings.](../images/keys.webp)
+![Keyboard shortcuts with the Commander tab selected and optional bindings listed.](../images/keys.webp)

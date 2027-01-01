@@ -15,7 +15,7 @@ The app is signed with Developer ID and the disk image is notarized by Apple. Th
 ## New in 1.0.4
 
 - Right-click the new **T5** icon in the Dock while TabFive is running to open a tab, jump to a folder, manage connections, check Activity or open Settings.
-- Choose **Classic** under **Settings → Display → Panel style**. Press **Shift-Command-J** for Quick Places and type to search.
+- Choose [**Classic**](manual/README.md#classic-panels) under **Settings → Display → Panel style**. Press **Shift-Command-J** for Quick Places and type to search.
 - [Save synchronization profiles](manual/README.md#synchronize-folders) and exclude names such as `*.tmp;node_modules`. Opening a profile only compares the two folders.
 - See [copy and move estimates](manual/README.md#copy-to-the-other-panel) and cancel the final move check with **Command-period**.
 
@@ -46,7 +46,7 @@ On some Mac keyboards, hold <kbd>Fn</kbd> with a function key.
 | [![Two versions of Field notes.txt with differences highlighted](images/compare.webp)](images/compare.webp) | [![Camera filenames alongside the proposed Atlas filenames](images/rename.webp)](images/rename.webp) |
 | Mark two files. Press <kbd>Shift</kbd> + <kbd>F3</kbd> and use <kbd>Enter</kbd> to jump to the next difference. | Mark a set of photos. Press <kbd>Control</kbd> + <kbd>M</kbd> to check each new name before applying it. |
 
-The [illustrated guide](manual/README.md) covers all 14 tasks, including [opening ZIP files](manual/README.md#browse-a-zip-archive), [reviewing a sync plan](manual/README.md#synchronize-folders) and [organizing connections](manual/README.md#organize-connections).
+The [illustrated guide](manual/README.md) covers all 15 topics, including [Classic panels](manual/README.md#classic-panels), [opening ZIP files](manual/README.md#browse-a-zip-archive), [reviewing a sync plan](manual/README.md#synchronize-folders) and [organizing connections](manual/README.md#organize-connections).
 
 ## Updates
 
