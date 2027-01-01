@@ -53,6 +53,14 @@ In TabFive 1.0.2 or later, use **TabFive → Check for Updates…** for a one-ti
 
 No GitHub account is required. The app checks public release information anonymously. If you have 1.0.1, download 1.0.3 manually. TabFive never downloads or installs a new version on its own.
 
+## Community
+
+[Discussions](https://github.com/cyberdeliaAI/tabfive-releases/discussions) · [Report a bug](https://github.com/cyberdeliaAI/tabfive-releases/issues) · [Sponsor](https://github.com/sponsors/cyberdeliaAI)
+
+[Which shortcut do you reach for first?](https://github.com/cyberdeliaAI/tabfive-releases/discussions/1) Share your favourite key combinations or ask about working with two panes. Use sample paths in screenshots.
+
+For bug reports, include your app version, operating system and steps to reproduce the problem.
+
 ## License
 
 TabFive 1.0.3 is [freeware for personal and business use](License.txt). Open **TabFive → Licenses** for the full terms and third-party notices. Keep independent backups of important files.
