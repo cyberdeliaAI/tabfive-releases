@@ -2,7 +2,7 @@
 
 [Back to TabFive](../README.md)
 
-The screenshots show fictional files and connections in TabFive 1.0.4 for macOS. These examples use default shortcuts. On some keyboards, hold Fn with a function key.
+Read [what’s new in 1.0.5](#new-in-105) for the latest controls. The screenshots below show fictional files and connections in TabFive 1.0.4 for macOS. These examples use default shortcuts. On some keyboards, hold Fn with a function key.
 
 1. [Two independent panels](#two-independent-panels)
 2. [Dark appearance](#dark-appearance)
@@ -171,3 +171,47 @@ After installing TabFive in Applications, use **Operation → Default file brows
 Review Commander alternatives or switch to All commands to edit a binding. Check the Changes tab before choosing Apply. Cancel leaves the draft unapplied.
 
 ![Keyboard shortcuts with the Commander tab selected and optional bindings listed.](../images/keys.webp)
+
+## New in 1.0.5
+
+### Set up your workspace
+
+Open **View → Customize Toolbar…**. Drag **Terminal here** into the preview and click **Done**. The button opens Terminal in the active panel’s current folder, just like **Control-1**. Highlighting a subfolder leaves that location unchanged. Your commands from **Settings → Commands** are available even if they have no shortcut.
+
+With the keyboard, use the arrows to choose a tile and Space to add it. Tab switches to the preview. Use Shift-Left or Shift-Right to rearrange a button, Space on a command to cycle through icons, and Delete to remove it. Return saves the layout. Escape discards the preview.
+
+Choose **View → Panel Layout…**. Try **Wide** on one side for long names and file sizes, and **Detailed** on the other for timestamps with seconds. **Compact** shows names in columns. **Standard** restores the original columns. Use **Choose Columns…** and **Save Current as Custom** to keep your own layout on that side. To keep folders alphabetical when files are sorted by date or size, enable **Always sort folders by name (A–Z)** in **Settings → Display**.
+
+### Review a group of files
+
+Mark some files in one local or mounted folder. Press **Control-Shift-M** to see just those items. Unmark any files you want to leave out. Press Escape to return to the previous view, keeping your marks and any name filter.
+
+- **Control-Shift-F7** moves the marked items into a new folder here. With no marks, it uses the cursor item. Enter a single new name. TabFive refuses to merge into an existing folder. After cancellation, check both locations before retrying.
+- **Shift-F7** creates an empty folder in the opposite panel and keeps focus on your starting side.
+- **F7** still creates a folder on the active side.
+
+### Browse matching trees
+
+Open two folders with matching subfolders and press **Control-Shift-B**. Enter a subfolder on either side. Both panels open the matching path. Backspace moves up to the starting folders. A missing counterpart ends the link without moving either side. Press the shortcut again to browse independently. Use [Synchronize](#synchronize-folders) separately to compare files and plan changes.
+
+### Search by name, size and date
+
+In **Settings → Quick Search → Match names**, choose **Fuzzy**. Typing `tf105` matches `TabFive-1.0.5.dmg` because those characters appear in order. Other choices match the beginning, end, either end or any part of a name. You can also ignore characters such as spaces and hyphens.
+
+For a deeper search press **Command-F** or **Option-F7**. Try `*.pdf`, a minimum size of `2 MiB` and a start date such as `2026-03-01`. Both ends of a range are inclusive. Size limits apply only to regular files.
+
+Choose **Options…** to search files, folders or both, and to include or skip subfolders. In a local or mounted folder, **Look inside archives** includes entries by name, size and date. It does not search the text inside archived files. Press Enter to reveal a match. If the results are incomplete, narrow the search before drawing conclusions.
+
+### Read a log and choose editors
+
+Open a local text file with **F3**. Press **L** to follow a growing log and press it again to stop. If another file replaces the log, Follow stops. TabFive remembers positions, selections and display options for up to 64 unchanged files in the current session. Follow always starts off. Quick Look remains available for PDFs and media.
+
+Choose **Settings → Operation → Add F4 editor rule…**, enter a mask such as `*.md;*.txt` and choose an editor. The first matching rule wins. Use **Move to top** to give a rule priority. Unmatched files open in your usual F4 editor.
+
+### Monitor a transfer
+
+The Dock icon shows operation progress. An ellipsis indicates activity without a percentage. A question mark means TabFive is waiting for your answer. You can disable Dock progress in **Settings → Display**.
+
+In **Settings → Operation**, optionally request a macOS alert for jobs lasting at least 30 seconds, 1 minute or 5 minutes. This starts off. Notifications omit names and paths. macOS controls permission and delivery.
+
+Right-click a volume or choose **Go → Volume Information…** to check its mount point, file system, access and exact available space.

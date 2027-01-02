@@ -6,18 +6,26 @@
 
 ## Download for macOS
 
-**[TabFive 1.0.4 for macOS →](https://github.com/cyberdeliaAI/tabfive-releases/releases/tag/v1.0.4)**<br>Apple silicon · macOS 12 or later · First launch on macOS 12 still needs testing.
+**[Download TabFive 1.0.5 (6.6 MB)](https://github.com/cyberdeliaAI/tabfive-releases/releases/download/v1.0.5/TabFive-1.0.5.dmg)** · [SHA-256 file](https://github.com/cyberdeliaAI/tabfive-releases/releases/download/v1.0.5/TabFive-1.0.5.dmg.sha256) · [Release notes](https://github.com/cyberdeliaAI/tabfive-releases/releases/tag/v1.0.5)
 
-**[Download TabFive 1.0.4 (6.5 MB)](https://github.com/cyberdeliaAI/tabfive-releases/releases/download/v1.0.4/TabFive-1.0.4.dmg)** · [SHA-256 file](https://github.com/cyberdeliaAI/tabfive-releases/releases/download/v1.0.4/TabFive-1.0.4.dmg.sha256)
+Apple silicon · macOS 12 or later · Developer ID signed and notarized by Apple. The source archives contain the public documentation. First launch on macOS 12 still needs testing.
 
-The app is signed with Developer ID and the disk image is notarized by Apple. The source archives contain this documentation repository.
+```sh
+brew install --cask cyberdeliaAI/apps/tabfive
+```
 
-## New in 1.0.4
+Already installed through Homebrew? Quit TabFive, run `brew update` and then `brew upgrade --cask cyberdeliaAI/apps/tabfive`.
 
-- Right-click the new **T5** icon in the Dock while TabFive is running to open a tab, jump to a folder, manage connections, check Activity or open Settings.
-- Choose [**Classic**](manual/README.md#classic-panels) under **Settings → Display → Panel style**. Press **Shift-Command-J** for Quick Places and type to search.
-- [Save synchronization profiles](manual/README.md#synchronize-folders) and exclude names such as `*.tmp;node_modules`. Opening a profile only compares the two folders.
-- See [copy and move estimates](manual/README.md#copy-to-the-other-panel) and cancel the final move check with **Command-period**.
+## New in 1.0.5
+
+- [Customize the toolbar](manual/README.md#set-up-your-workspace) with Terminal, your own commands and separators. Save a layout for each panel.
+- [Review marked files](manual/README.md#review-a-group-of-files) with **Control-Shift-M**. Move them into a new folder with **Control-Shift-F7**, or use **Shift-F7** to create an empty folder in the opposite panel.
+- [Browse matching folders](manual/README.md#browse-matching-trees) together with **Control-Shift-B**.
+- [Search by size and date](manual/README.md#search-by-name-size-and-date), include archive names or use fuzzy matching in Quick Search.
+- [Resume reading with F3](manual/README.md#read-a-log-and-choose-editors), follow a log with **L** and choose F4 editors by file type.
+- [Monitor transfers](manual/README.md#monitor-a-transfer) from the Dock, enable optional completion alerts and inspect available space on a disk or share.
+
+[See all 15 changes and installation instructions](https://github.com/cyberdeliaAI/tabfive-releases/releases/tag/v1.0.5).
 
 ## From one folder to another
 
@@ -46,7 +54,7 @@ On some Mac keyboards, hold <kbd>Fn</kbd> with a function key.
 | [![Two versions of Field notes.txt with differences highlighted](images/compare.webp)](images/compare.webp) | [![Camera filenames alongside the proposed Atlas filenames](images/rename.webp)](images/rename.webp) |
 | Mark two files. Press <kbd>Shift</kbd> + <kbd>F3</kbd> and use <kbd>Enter</kbd> to jump to the next difference. | Mark a set of photos. Press <kbd>Control</kbd> + <kbd>M</kbd> to check each new name before applying it. |
 
-The [illustrated guide](manual/README.md) covers all 15 topics, including [Classic panels](manual/README.md#classic-panels), [opening ZIP files](manual/README.md#browse-a-zip-archive), [reviewing a sync plan](manual/README.md#synchronize-folders) and [organizing connections](manual/README.md#organize-connections).
+The [illustrated guide](manual/README.md) covers everyday tasks, including [Classic panels](manual/README.md#classic-panels), [opening ZIP files](manual/README.md#browse-a-zip-archive), [reviewing a sync plan](manual/README.md#synchronize-folders) and [organizing connections](manual/README.md#organize-connections).
 
 ## Updates
 
@@ -64,6 +72,6 @@ For bug reports, include your app version, operating system and steps to reprodu
 
 ## License
 
-TabFive 1.0.4 is [freeware for personal and business use](License.txt). Open **TabFive → Licenses** for the full terms and third-party notices. Keep independent backups of important files.
+TabFive 1.0.5 is [freeware for personal and business use](License.txt). Open **TabFive → Licenses** for the full terms and third-party notices. Keep independent backups of important files.
 
 [Release conventions](RELEASES.md) · [tabfive.app](https://tabfive.app/)
